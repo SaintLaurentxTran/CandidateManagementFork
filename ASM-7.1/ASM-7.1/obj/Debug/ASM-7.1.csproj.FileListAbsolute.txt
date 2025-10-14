@@ -1,0 +1,12 @@
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\bin\Debug\ASM-7.1.exe.config
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\bin\Debug\ASM-7.1.exe
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\bin\Debug\ASM-7.1.pdb
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM-7.1.csproj.AssemblyReference.cache
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM_7._1.Form1.resources
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM_7._1.frmTimUngVien.resources
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM_7._1.Properties.Resources.resources
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM-7.1.csproj.GenerateResource.cache
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM-7.1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM-7.1.exe
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM-7.1.pdb
+C:\Users\DELL\Documents\repo\ASM7.1\ASM-7.1\ASM-7.1\obj\Debug\ASM-7.1.exe.config
